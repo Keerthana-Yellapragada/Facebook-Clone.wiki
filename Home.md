@@ -1,6 +1,6 @@
-Welcome to the WellnessPage wiki!
+# Welcome to the WellnessPage wiki!
 
-Click the links below to view more details on our website:
+## Click the links below to view more details on our website:
 
 [Database Schema](https://github.com/Keerthana-Yellapragada/Facebook-Clone/wiki/Database-Schema)
 
