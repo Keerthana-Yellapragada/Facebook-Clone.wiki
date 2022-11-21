@@ -1,46 +1,43 @@
 
 WellnessPage is a website inspired by facebook where patients can connect with each other and provide a support community.
+
 Features List
 
 
 New Account Creation, log in, log out, and guest/demo login
 Users can sign up, log in, log out
 Users can login as a demo user to test out the site
-Users can try out certain features without logging in
 Logged out users are directed to homepage
 
 CRUD for Posts
 Users can create a post, read posts, edit a post, and delete a post
 Home Page shows all posts on the website
 Users can edit their posts
-Users can delete the project
-I want to add images to my posts
+Users can delete their own posts
+Users can add images to their posts
 
 CRUD for Comments
-Users can choose to leave comments, edit their comments, and delete comments
-Users can choose to sign up to be donors
-Donor’s profile can be viewed and donors can edit their profile.
-Donors can update their profile
-Donors can delete their profile
+Users can choose to leave comments, edit their comments, and delete comments on their own posts and other people’s posts
+Users can view all comments on the website
+Users can edit comments written by them
+Users can delete comments that they  have written and other comments on their own posts
 
 CRUD for Likes
-Users can like posts and comments
-Users can love posts and comments
-Users can delete their likes/loves on posts and comments
+Users can like posts and comments throughout the website
+Users can love posts and comments throughout the website
+Users can delete their likes/loves on posts and comments throughout the website
 
+ 
+
+Friends
+Users can add friends to their friend list
+User can view all the friends on their friend list
+Users can edit their friend list
+Users can delete their friends from their friend list
+
+User Profile Page: Users can see all of their profile information, friend lists, groups, posts,etc
 Partial CRUD: Search Bar - Create and Read 
 LIVE CHAT FEATURE
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -118,15 +115,6 @@ I can click "Delete" to permanently delete a post I have posted, when I no longe
 
 
 
-
-
-
-
-
-
-
-
-
 Comments
 
 Create
@@ -156,13 +144,25 @@ I want to be able to change likes to love and unlike/dislike comments and posts 
 Delete
 I want the ability to remove a like/love that I left anywhere on the website
 
-Friends
+Friends:
+
+Create
+I want to be able to add friends to my friend list
+
+Read
+I want to be able to see all my friends in my friend list and visit their profiles. I want to be able to like their posts and leave comments on them.
+
+Update
+I want to be able to edit who is in my friend list
+
+Delete
+
+I want to be able to “unfriend” people and remove them from my friend list
 
 Search Bar
 
-View Search Results
 As a user, I’d like to search for certain keywords that bring up friends’ profiles
-I would want to filter based on first and last name
+I would want to filter friends based on first and last name
 
 
 
