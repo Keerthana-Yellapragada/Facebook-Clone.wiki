@@ -1,1 +1,1 @@
-![Facebook Database Schema (6)](https://user-images.githubusercontent.com/85444662/203183075-44b2b1b4-205d-4017-85f9-5cc7615d613a.png)
+![Copy of Facebook Database Schema](https://user-images.githubusercontent.com/85444662/204109038-3523e9fe-0abc-4afc-b23f-64421ac10d36.png)
