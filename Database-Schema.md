@@ -1,3 +1,4 @@
 # Database Schema for Facebook/WellnessPage
 
-![Copy of Facebook Database Schema](https://user-images.githubusercontent.com/85444662/204109038-3523e9fe-0abc-4afc-b23f-64421ac10d36.png)
+
+![WellnessPage DatabaseSchema](https://user-images.githubusercontent.com/85444662/218834845-01449202-ce9d-4900-bbf4-d7593b7a90bc.png)
